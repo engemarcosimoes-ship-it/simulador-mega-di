@@ -2,8 +2,8 @@
  "fundo": "CAIXA Mega DI RF",
  "cnpj": "10322633000170",
  "fonte": "CVM - Dados Abertos - Informe Diário",
- "atualizado_em": "2026-12-02 04:55",
- "ultima_data": "2026-11-30",
+ "atualizado_em": "2026-12-03 09:32",
+ "ultima_data": "2026-12-01",
  "tributacao": {
   "longo_prazo": true,
   "fonte": "https://dados.cvm.gov.br/dados/FI/CAD/DADOS/registro_fundo_classe.zip",
@@ -92,6 +92,7 @@
   "2026-11-25": 5.416913,
   "2026-11-26": 5.419659,
   "2026-11-27": 5.422834,
-  "2026-11-30": 5.425564
+  "2026-11-30": 5.425564,
+  "2026-12-01": 5.428329
  }
 }
